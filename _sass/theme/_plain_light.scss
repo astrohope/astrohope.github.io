@@ -1,0 +1,56 @@
+/* ==========================================================================
+    PLAIN THEME - LIGHT VERSION
+    White background, black text, blue links. The dark version is
+    intentionally identical so the site always renders white.
+    ========================================================================== */
+
+/* Color codes used for the theme */
+$primary-color              : #1a0dab;
+$dark-primary-color         : #000000;
+$darker-primary-color       : #000000;
+$light-primary-color        : #555555;
+
+$background                 : #ffffff;
+$background-light           : #dddddd;
+$background-lighter         : #f5f5f5;
+$text                       : #111111;
+$link                       : #1a0dab;
+$link-dark                  : #0b0080;
+$link-light                 : #551a8b;
+$footer                     : #ffffff;
+
+/* Color codes used for the site */
+$danger-color               : #b00020;
+$info-color                 : #2f5f8a;
+$notice-color               : #666666;
+$success-color              : #2e7d32;
+$warning-color              : #b26a00;
+
+/* Other basic settings for the template */
+$border-radius              : 0;
+$box-shadow                 : none;
+$global-transition          : none;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 3px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+:root {
+    --global-base-color                 : #{$text};
+    --global-bg-color                   : #{$background};
+    --global-footer-bg-color            : #{$footer};
+    --global-border-color               : #{$background-light};
+    --global-dark-border-color          : #{$background-light};
+    --global-code-background-color      : #{$background-lighter};
+    --global-code-text-color            : #{$text};
+    --global-fig-caption-color          : #{$light-primary-color};
+    --global-link-color                 : #{$link};
+    --global-link-color-hover           : #{$link-dark};
+    --global-link-color-visited         : #{$link-light};
+    --global-masthead-link-color        : #{$text};
+    --global-masthead-link-color-hover  : #{$text};
+    --global-text-color                 : #{$text};
+    --global-text-color-light           : #{$light-primary-color};
+    --global-thead-color                : #{$background-lighter};
+}

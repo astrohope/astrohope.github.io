@@ -1,0 +1,186 @@
+/* ==========================================================================
+   PLAIN OVERRIDES
+   A simple, text-first look: white page, black serif text, blue links,
+   no colored bars, boxes, shadows or animations. Remove the "layout/plain"
+   line in assets/css/main.scss to go back to the stock Academic Pages look.
+   ========================================================================== */
+
+$plain-font: "Charter", "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+
+/* Plain white page (replaces the DESI-map background image) */
+html {
+  background: #fff none !important;
+}
+
+html, body {
+  background-color: #fff;
+  color: var(--global-text-color);
+}
+
+/* Content sits directly on the page, no grey translucent card */
+.page__content {
+  background: transparent;
+  -webkit-backdrop-filter: none;
+          backdrop-filter: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  color: var(--global-text-color);
+
+  p, li, dl { color: var(--global-text-color); }
+
+  h2 { border-bottom: 1px solid #e5e5e5; }
+
+  a { color: var(--global-link-color); }
+  a:visited { color: var(--global-link-color-visited); }
+  a:hover { color: var(--global-link-color-hover); }
+}
+
+/* Sidebar text in the same serif, dark grey */
+.author__name,
+.author__bio,
+.author__urls,
+.author__urls li,
+.author__urls a {
+  font-family: $plain-font;
+  color: var(--global-text-color);
+}
+.author__urls .fas,
+.author__urls .fab,
+.author__urls .ai,
+.author__urls .fa { color: #444; }
+
+body,
+.page__content,
+.archive,
+.author__content,
+.masthead__inner-wrap,
+.page__footer,
+h1, h2, h3, h4, h5, h6,
+.page__title,
+.archive__item-title {
+  font-family: $plain-font;
+}
+
+/* No fade-in animations anywhere */
+.masthead,
+.page__content,
+.page__title,
+.sidebar,
+.archive,
+.page__footer {
+  -webkit-animation: none !important;
+          animation: none !important;
+}
+
+/* Masthead: white, a single hairline underneath */
+.masthead {
+  background: #fff;
+  &::after { background: #ddd; }
+}
+
+.masthead__menu-item a,
+.greedy-nav a {
+  color: var(--global-text-color);
+}
+
+.greedy-nav {
+  background: #fff;
+  a:hover { text-decoration: underline; }
+  button { background-color: #fff; }
+  .navicon,
+  .navicon::before,
+  .navicon::after { background: #111; }
+  .hidden-links {
+    background: #fff;
+    border: 1px solid #ddd;
+    box-shadow: none;
+  }
+}
+
+.masthead__menu-item.selected a,
+.masthead__menu-item.selected a:hover {
+  border-bottom: 1px solid var(--global-text-color);
+}
+
+/* Links: classic blue, underlined in body text */
+a { color: var(--global-link-color); }
+a:visited { color: var(--global-link-color-visited); }
+.page__content a,
+.archive a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Body text */
+.page__content {
+  font-size: 1.05em;
+  line-height: 1.6;
+
+  h1, h2, h3 {
+    font-weight: 600;
+    margin-top: 1.6em;
+  }
+}
+
+/* Archive pages (publications, talks, teaching) */
+.archive__item-title a { color: var(--global-link-color); }
+.archive__item-excerpt,
+.archive__item p { color: var(--global-text-color); }
+.archive__item-teaser { box-shadow: none; }
+
+.page__title {
+  font-weight: 600;
+}
+
+/* Sidebar: no card, no shadow, square photo corners softened only slightly */
+.author__urls {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  &::before, &::after { display: none; }
+}
+
+.author__avatar img {
+  border-radius: 4px;
+  border: none;
+  padding: 0;
+}
+
+.author__urls-wrapper .btn {
+  background: #fff;
+  color: var(--global-text-color);
+  border: 1px solid #ccc;
+}
+
+/* Footer: white with a hairline, muted text */
+.page__footer {
+  background: #fff;
+  color: #666;
+  border-top: 1px solid #ddd;
+  font-size: 0.8em;
+  a { color: #666; }
+  .fas, .fab, .far, .fal { color: #666; }
+  footer { border-top: none; }
+}
+
+/* Buttons and notices without heavy color blocks */
+.btn {
+  box-shadow: none;
+  border-radius: 2px;
+}
+
+/* Tables and code: light grey, no rounded corners */
+pre, code, .highlight {
+  border-radius: 0;
+}
+
+/* Same serif in the sidebar and footer (beats the template's sans-serif rules) */
+.sidebar h3.author__name,
+.sidebar p.author__bio,
+.sidebar .author__urls li,
+.page__footer .page__footer-copyright,
+.page__footer .page__footer-follow,
+.page__footer .page__footer-follow li {
+  font-family: $plain-font;
+}
