@@ -7,6 +7,207 @@
       "city": "Ann Arbor",
       "countryCode": "MI"
     },
-    "summary": "I am a rising senior at the University of Michigan, studying physics and mathematics. I am pursuing an honors thesis in cosmology theory, and I also have done quite a bit of research in instrumentation--including at Fermilab and LBNL. I am the co-president of the UM Society of Physics Students, and I have won over $74,000 in scholarships, awards, and fellowships for my academic and research work in undergrad."
-  }
+    "summary": "I am a rising senior at the University of Michigan, studying physics and mathematics. I am pursuing an honors thesis in cosmology theory, and I also have done quite a bit of research in instrumentation--including at Fermilab and LBNL. I am the co-president of the UM Society of Physics Students, and I have won over $74,000 in scholarships, awards, and fellowships for my academic and research work in undergrad.",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/andhope"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "Education",
+      "items": [
+        {
+          "title": "B.S. Honors Physics and Mathematics",
+          "subtitle": "University of Michigan",
+          "date": "2027",
+          "detail": "Honors Thesis (in progress): Debiasing cosmology for future LSS surveys with baryon constraints at small scales."
+        }
+      ]
+    },
+    {
+      "title": "Academic Awards and Honors",
+      "compact": true,
+      "items": [
+        {
+          "title": "Outstanding Poster Award",
+          "subtitle": "Fermilab 59th Users and Affiliates Meeting",
+          "date": "2026"
+        },
+        {
+          "title": "Walter Gray Fellowship (sole inaugural fellow)",
+          "subtitle": "University of Michigan Physics Dept.",
+          "date": "2026"
+        },
+        {
+          "title": "DESI Summer Research Fellowship (one of 15 inaugural awardees)",
+          "subtitle": "DESI Collaboration",
+          "date": "2026"
+        },
+        {
+          "title": "Honors Research Travel Grant",
+          "subtitle": "University of Michigan Honors Program",
+          "date": "2026"
+        },
+        {
+          "title": "Undergraduate Research Travel Award",
+          "subtitle": "University of Michigan Physics Dept.",
+          "date": "2026"
+        },
+        {
+          "title": "Ralph B. Bodine Scholarship (largest physics dept. award)",
+          "subtitle": "University of Michigan Physics Dept.",
+          "date": "2025"
+        },
+        {
+          "title": "James B. Angell Scholar",
+          "subtitle": "University of Michigan",
+          "date": "2025"
+        },
+        {
+          "title": "Otho Lyle Tiffany & Mary Lois Tiffany Fellowship",
+          "subtitle": "University of Michigan Physics Dept.",
+          "date": "2024"
+        },
+        {
+          "title": "Walter Grishkot Memorial Scholarship",
+          "subtitle": "Grishkot Foundation",
+          "date": "2023"
+        }
+      ]
+    },
+    {
+      "title": "Research Experience",
+      "items": [
+        {
+          "title": "Debiasing Cosmology for Future LSS Surveys With Baryons",
+          "subtitle": "Advisors: Dragan Huterer, Uendert Andrade",
+          "date": "Sept. 2025 - Present",
+          "detail": "Used Fisher forecasting to deliver concrete requirements for galaxy full-shape analyses so cosmology stays unbiased at smaller scales (higher wavenumber). Tested sensitivity of LSS simulation models when introducing priors across wavenumber bins with partial dependence functions. Plotted galaxy-galaxy power spectrum and angular power spectrum with varied baryon effects."
+        },
+        {
+          "title": "Bayesian Optimization for CCD Parameter Selection — Walter Gray Fellow, Fermilab",
+          "subtitle": "Advisors: Guillermo Fernandez-Moroni, Alex Drlica-Wagner",
+          "date": "June 2026 - Present",
+          "detail": "Optimal parameter selection (e.g. choosing pixel voltages), is a very costly effort when done manually. I wrote scripts to run CCD imaging, analysis, and a gaussian process based Bayesian optimization algorithm to automate finding best parameters. I also developed simulations to characterize importance of various sources of error in CCDs (amplifier noise, spurious charge, dark current, etc.) for uses in different science cases."
+        },
+        {
+          "title": "Piezoelectric Bender Fiber Positioner R&D",
+          "subtitle": "Advisor: Michael Schubnell",
+          "date": "Sept. 2024 - Jan. 2026",
+          "detail": "Designed parts on Inventor and TinkerCAD, considering the anti-collision and small envelope constraints given for SPEC-S5 robots. 3D printed, hand-fabricated, and precision tested prototype fiber positioner robots that implement piezoelectric to the phi stage of the design from the DESI robots. Data analysis and control scripts with Python for the prototype positioners. Built a closed-loop joystick to control the piezo."
+        },
+        {
+          "title": "Fiber Positioner Robot Performance Testing — SULI Intern, Berkeley Lab",
+          "subtitle": "Advisors: Nick Wenner, Joe Silber, David Schlegel",
+          "date": "June - Aug. 2025",
+          "detail": "Built test stand, assembled, soldered, and calibrated fragile fiber positioner robots. Tested physical properties of the robots, developed python control scripts for movement of multiple robots simultaneously or individually. Derived and wrote optimal correction-move scripts to improve precision from ∼77% off-target after blind move to ∼4% off-target post-correction. Correction scheme brings robots within 1 micron of error with repeated moves. Developed scripts to analyze multi-robot data under various movement tests. Created SQL system for storing all future robot testing results in the lab."
+        },
+        {
+          "title": "CMB-CIB Cross Correlation via Galactic Dust Maps",
+          "subtitle": "Advisors: Minh Nguyen, Dragan Huterer",
+          "date": "Oct. 2023 - June 2024",
+          "detail": "Sorted bins and masked CMB data from Planck, cross-correlated power spectra of the CIB and CMB using CAMB and NaMaster. Plotted Mollweide projections of various CMB and CIB temperature maps."
+        }
+      ]
+    },
+    {
+      "title": "Publications",
+      "groups": [
+        {
+          "title": "Journal Publications",
+          "items": [
+            {
+              "title": "Hope, A., Huterer, D., Andrade, U. “Debiasing cosmology for future LSS surveys by understanding baryonic effects at high wavenumber.” In preparation."
+            }
+          ]
+        },
+        {
+          "title": "Conference Proceedings",
+          "items": [
+            {
+              "title": "Silber, J., Wenner, N., Schlegel, D., et al. “Miniature fiber positioning stage with planetary gear configured in a new eccentric star (“ECSTAR”) mode for 6.2 mm pitch robots” In preparation."
+            },
+            {
+              "title": "Wenner, N., Silber, J., Schlegel, D., et al. “Linear motion flexure (“R-FLEX”) for miniature 6.2 mm pitch optical fiber positioning robots with polar (R-θ) kinematics” SPIE Proceedings, doi: <a href=\"https://doi.org/10.1117/12.3105606\">10.1117/12.3105606</a>."
+            },
+            {
+              "title": "Schubnell, M., Fanning, T., Hope, A., et al. “A Hybrid R–Theta Fiber Positioning Robot Using a Piezoelectric Bender for Radial Motion.” SPIE Proceedings, doi: <a href=\"https://doi.org/10.1117/12.3105086\">10.1117/12.3105086</a>."
+            }
+          ]
+        }
+      ],
+      "compact": true
+    },
+    {
+      "title": "Presentations",
+      "groups": [
+        {
+          "title": "Oral Presentations",
+          "items": [
+            {
+              "title": "“Skipper CCD Parameter Optimization with Machine Learning”",
+              "note": "DESI Summer Fellows Final Presentations, Online. 2026<br>Spec-S5 Collaboration Meeting, Online. 2026"
+            },
+            {
+              "title": "“Debiasing cosmology for future LSS surveys by understanding small-scale baryonic effects”",
+              "note": "New Perspectives Conference, Fermilab. 2026"
+            }
+          ]
+        },
+        {
+          "title": "Poster Presentations",
+          "items": [
+            {
+              "title": "“Skipper CCD Parameter Optimization with Machine Learning” — Outstanding Poster Award",
+              "note": "59th Users and Affiliates & APS Divisions of Particles and Fields Joint Meeting, Fermilab. 2026<br>WD&E Intern Poster Session, Fermilab. 2026"
+            },
+            {
+              "title": "“Debiasing cosmology for future LSS surveys by understanding baryonic effects at high wavenumber”",
+              "note": "APS Global Summit, Denver, CO. All Expenses Covered with Awards. 2026"
+            },
+            {
+              "title": "“Lifetime testing of R-FLEX: flexure-based positioner robots for massively parallel spectroscopic instruments”",
+              "note": "APS Eastern Great Lakes Fall Meeting, Eastern Michigan University. 2025<br>WD&E Intern Poster Session, Lawrence Berkeley National Laboratory. 2025"
+            },
+            {
+              "title": "“Cross-Correlation of the Cosmic Microwave Background and Cosmic Infrared Background”",
+              "note": "Students in Applied Mathematics Symposium, University of Michigan. 2024<br>Undergraduate Research Opportunity Program Symposium, University of Michigan. 2024"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Leadership, Teaching, and Outreach",
+      "items": [
+        {
+          "title": "Co-President, Society of Physics Students",
+          "date": "Apr. 2026 - Present",
+          "detail": "Formerly Vice President (2025 - 2026), and Tutoring Chair (2024 - 2025). Lead the largest increase in student participation in UM SPS history, more than tripling average headcount. Scheduled professors for biweekly Speaker Series lectures. Planned résumé workshops, summer research application workshops, and research symposiums for undergraduate physics students. Held office hours 3x weekly for course advising, tutoring, and coding help."
+        },
+        {
+          "title": "Teaching Assistant, Physics 390: Modern Physics",
+          "date": "Jan. - May 2025",
+          "detail": "Graded ∼100 weekly written problem sets."
+        },
+        {
+          "title": "Undergraduate Instructor, Michigan Math and Science Scholars Program",
+          "date": "July - Aug. 2024",
+          "detail": "Taught Climbing the Distance Ladder: How Astronomers Survey the Universe, an MMSS course for ∼20 high school students. Led labs on N-Body simulations, VPython gravity simulations, and parallax calculations. Gave intro lectures on the solar system, vectors, special and general relativity, and the structure of a physics degree."
+        }
+      ]
+    },
+    {
+      "title": "Extracurricular Activities",
+      "items": [
+        {
+          "title": "Winger/Fullback, University of Michigan Men’s Rugby",
+          "date": "2024 - Present"
+        }
+      ]
+    }
+  ]
 }

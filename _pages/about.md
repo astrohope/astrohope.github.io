@@ -18,7 +18,7 @@ I was awarded the Walter Gray Fellowship by my university to spend this past sum
 
 Please see my CV for a concise review of my experience, awards, etc.
 
-Upcoming Coursework
+Current Coursework
 =======
 
-This coming fall semester, I am taking Quantum Field Theory 1 (Peskin & Schroeder), Statistical Mechanics (Adkins, Kittel & Kroemer), and Electrodynamics and Classical Fields 1 (Zangwill, Jackson). I am also studying for the Physics GRE exam and applying to graduate school.
+I am currently taking Quantum Field Theory 1 (Peskin & Schroeder), Statistical Mechanics (Adkins, Kittel & Kroemer), and a mathematics education class.

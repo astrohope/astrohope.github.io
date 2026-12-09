@@ -63,6 +63,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 /* No fade-in animations anywhere */
+#main,
 .masthead,
 .page__content,
 .page__title,
@@ -183,4 +184,24 @@ pre, code, .highlight {
 .page__footer .page__footer-follow,
 .page__footer .page__footer-follow li {
   font-family: $plain-font;
+}
+
+/* CV page */
+.cv-container { font-family: $plain-font; }
+.cv-list { padding-left: 0; margin-left: 0; }
+.cv-item { margin-bottom: 1.1rem; }
+.cv-item-header { gap: 1rem; margin-bottom: 0.2rem; }
+.cv-item-title { font-size: 1rem; }
+.cv-item-date { white-space: nowrap; color: #555; font-style: italic; }
+.cv-item-subtitle { font-style: italic; margin-bottom: 0.25rem; }
+.cv-item-detail { line-height: 1.55; }
+.cv-item-note { color: #444; }
+.cv-group-title { font-size: 1.05rem; margin: 1rem 0 0.6rem; }
+.cv-list--compact .cv-item { margin-bottom: 0.5rem; }
+.cv-list--compact .cv-item-header { margin-bottom: 0; }
+.cv-list--compact .cv-item-title { font-weight: normal; }
+.cv-list--compact .cv-item-content { display: inline; }
+.cv-list--compact .cv-item-subtitle { margin: 0; color: #555; }
+@media (max-width: 600px) {
+  .cv-item-header { flex-direction: column; gap: 0; }
 }

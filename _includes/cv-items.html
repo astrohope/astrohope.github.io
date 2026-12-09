@@ -1,0 +1,17 @@
+<ul class="cv-list{% if include.compact %} cv-list--compact{% endif %}">
+  {% for item in include.items %}
+  <li class="cv-item">
+    <div class="cv-item-header">
+      <div class="cv-item-title">{{ item.title }}</div>
+      {% if item.date %}<div class="cv-item-date">{{ item.date }}</div>{% endif %}
+    </div>
+    {% if item.subtitle or item.detail or item.note %}
+    <div class="cv-item-content">
+      {% if item.subtitle %}<div class="cv-item-subtitle">{{ item.subtitle }}</div>{% endif %}
+      {% if item.detail %}<div class="cv-item-detail">{{ item.detail }}</div>{% endif %}
+      {% if item.note %}<div class="cv-item-detail cv-item-note">{{ item.note }}</div>{% endif %}
+    </div>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
