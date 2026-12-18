@@ -205,3 +205,59 @@ pre, code, .highlight {
 @media (max-width: 600px) {
   .cv-item-header { flex-direction: column; gap: 0; }
 }
+
+/* Research page: blog-style entries */
+.research-entry {
+  padding: 1.75rem 0 1.5rem;
+  border-top: 1px solid #e5e5e5;
+  &:first-of-type { margin-top: 1rem; }
+}
+.research-entry__title {
+  margin: 0 0 0.35rem;
+  border-bottom: none;
+  font-size: 1.35em;
+}
+.research-entry__meta {
+  color: #555;
+  font-size: 0.85em;
+  font-style: italic;
+  margin: 0 0 1rem;
+  line-height: 1.5;
+  a { color: #555 !important; }
+}
+.research-entry__figures {
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 1rem;
+  grid-template-columns: minmax(0, 1fr);
+  &--2 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  figure { margin: 0; }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #e5e5e5;
+  }
+  figcaption {
+    font-size: 0.8em;
+    color: #555;
+    margin-top: 0.35rem;
+    line-height: 1.4;
+  }
+  @media (max-width: 600px) { &--2 { grid-template-columns: minmax(0, 1fr); } }
+}
+.research-entry__summary p { margin-bottom: 0.75rem; }
+.research-entry__award { font-size: 0.9em; margin: 0 0 0.5rem; }
+.research-entry__links {
+  font-size: 0.9em;
+  margin: 0;
+}
+
+/* Research page uses the full-width archive layout like the CV page */
+.research-list {
+  font-family: $plain-font;
+  > p { margin-bottom: 1rem; }
+  a { text-decoration: underline; text-underline-offset: 2px; }
+  .research-entry__summary strong { font-weight: 600; }
+}
+.archive > h1.page__title { font-family: $plain-font; }
