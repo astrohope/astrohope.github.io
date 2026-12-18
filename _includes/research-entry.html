@@ -16,7 +16,7 @@
   </div>
   {% endif %}
 
-  <div class="research-entry__summary">{{ e.content }}</div>
+  <div class="research-entry__summary">{{ e.content | markdownify }}</div>
 
   {% if e.award %}<p class="research-entry__award">★ {{ e.award }}</p>{% endif %}
 

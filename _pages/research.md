@@ -18,7 +18,7 @@ author_profile: false
 </style>
 
 <div class="cv-container research-list">
-<p>My research sits between cosmology and the instruments that make cosmological measurements possible. Each entry below summarizes a project and my part in it, with links for further reading.</p>
+<p>See below for summaries of my undergraduate research experiences, with links to further reading.</p>
 {%- assign entries = site.research | sort: "order" %}
 {%- for entry in entries -%}
 {% include research-entry.html entry=entry %}
