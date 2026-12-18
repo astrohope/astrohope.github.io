@@ -78,41 +78,6 @@
       ]
     },
     {
-      "title": "Research Experience",
-      "items": [
-        {
-          "title": "Debiasing Cosmology for Future LSS Surveys With Baryons",
-          "subtitle": "Advisors: Dragan Huterer, Uendert Andrade",
-          "date": "Sept. 2025 - Present",
-          "detail": "Used Fisher forecasting to deliver concrete requirements for galaxy full-shape analyses so cosmology stays unbiased at smaller scales (higher wavenumber). Tested sensitivity of LSS simulation models when introducing priors across wavenumber bins with partial dependence functions. Plotted galaxy-galaxy power spectrum and angular power spectrum with varied baryon effects."
-        },
-        {
-          "title": "Bayesian Optimization for CCD Parameter Selection — Walter Gray Fellow, Fermilab",
-          "subtitle": "Advisors: Guillermo Fernandez-Moroni, Alex Drlica-Wagner",
-          "date": "June 2026 - Present",
-          "detail": "Optimal parameter selection (e.g. choosing pixel voltages), is a very costly effort when done manually. I wrote scripts to run CCD imaging, analysis, and a gaussian process based Bayesian optimization algorithm to automate finding best parameters. I also developed simulations to characterize importance of various sources of error in CCDs (amplifier noise, spurious charge, dark current, etc.) for uses in different science cases."
-        },
-        {
-          "title": "Piezoelectric Bender Fiber Positioner R&D",
-          "subtitle": "Advisor: Michael Schubnell",
-          "date": "Sept. 2024 - Jan. 2026",
-          "detail": "Designed parts on Inventor and TinkerCAD, considering the anti-collision and small envelope constraints given for SPEC-S5 robots. 3D printed, hand-fabricated, and precision tested prototype fiber positioner robots that implement piezoelectric to the phi stage of the design from the DESI robots. Data analysis and control scripts with Python for the prototype positioners. Built a closed-loop joystick to control the piezo."
-        },
-        {
-          "title": "Fiber Positioner Robot Performance Testing — SULI Intern, Berkeley Lab",
-          "subtitle": "Advisors: Nick Wenner, Joe Silber, David Schlegel",
-          "date": "June - Aug. 2025",
-          "detail": "Built test stand, assembled, soldered, and calibrated fragile fiber positioner robots. Tested physical properties of the robots, developed python control scripts for movement of multiple robots simultaneously or individually. Derived and wrote optimal correction-move scripts to improve precision from ∼77% off-target after blind move to ∼4% off-target post-correction. Correction scheme brings robots within 1 micron of error with repeated moves. Developed scripts to analyze multi-robot data under various movement tests. Created SQL system for storing all future robot testing results in the lab."
-        },
-        {
-          "title": "CMB-CIB Cross Correlation via Galactic Dust Maps",
-          "subtitle": "Advisors: Minh Nguyen, Dragan Huterer",
-          "date": "Oct. 2023 - June 2024",
-          "detail": "Sorted bins and masked CMB data from Planck, cross-correlated power spectra of the CIB and CMB using CAMB and NaMaster. Plotted Mollweide projections of various CMB and CIB temperature maps."
-        }
-      ]
-    },
-    {
       "title": "Publications",
       "groups": [
         {
