@@ -9,6 +9,8 @@ redirect_from:
 
 I am an undergraduate at the University of Michigan studying honors physics and mathematics. I am very excited about cosmology, and physics as a whole really. I plan on pursuing experimental cosmology in graduate school, and I hope to stay involved with all the great experiments that are underway.
 
+Please see my [CV](/cv-json/) for a full review of my experience, awards, etc.
+
 Research
 =======
 
@@ -16,7 +18,7 @@ For my honors thesis, I am investigating the effects of baryon-informed error pa
 
 I was awarded the Walter Gray Fellowship by my university to spend this past summer at Fermilab, working with [Guillermo Fernandez-Moroni](https://inspirehep.net/authors/1684137) on Skipper CCDs. This project is co-advised by [Alex Drlica-Wagner](https://kadrlica.github.io/). I spent Summer 2025 at Lawrence Berkeley National Lab through the Department of Energy SULI program, where I worked on fiber positioner robots for Spec-S5 in [David Schlegel](https://inspirehep.net/authors/1020065)’s group.
 
-Please see my CV for a concise review of my experience, awards, etc.
+More information about my research is on the [Research page](/research/).
 
 Current Coursework
 =======
