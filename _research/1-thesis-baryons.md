@@ -2,7 +2,7 @@
 title: "Debiasing cosmology for future large-scale structure surveys"
 order: 1
 period: "Sept. 2025 – present"
-where: "Honors thesis, University of Michigan"
+where: "Honors Thesis, University of Michigan"
 advisors: '[Dragan Huterer](https://websites.umich.edu/~huterer/), [Uendert Andrade](https://uendert.github.io/)'
 images:
   # - src: /images/research/thesis-1.png

@@ -12,4 +12,7 @@ links:
   - label: "Poster"
     # url: /files/skipper-ccd-poster.pdf
 ---
-Skipper CCDs can count individual electrons, but getting the best performance out of them means tuning many operating parameters, such as pixel voltages, which is slow and costly by hand. **My contribution:** I wrote software that runs CCD imaging and analysis inside a Gaussian-process Bayesian optimization loop, finding good parameters automatically. I also built simulations to characterize how amplifier noise, spurious charge and dark current matter for different science cases.
+
+The development of novel detectors faces a bottleneck in the 'parameter selection' phase. For a CCD, voltages across the silicon control the charge transfer efficiency, clocking speed, full well depth (charge capacity), and noise. Traditionally, a significant amount of a scientist's time must be spent characterizing and testing these various parameters in order to optimize them for different science goals. This process can be streamlined with closed-loop Bayesian optimization (BO), using Gaussian processes through live measurements on the device. In this project, I demonstrate the effectiveness of this method in parameter optimization on Skipper CCDs and its potential to be fully automated. I then investigated methods to weigh the objective function for different science cases, where performance needs vary. With this, I built simulations to characterize how amplifier noise, spurious charge, and dark current affect results.
+
+Read more in my [poster](https://indico.fnal.gov/event/73552/contributions/344910/).
