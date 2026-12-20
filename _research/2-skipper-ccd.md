@@ -1,7 +1,7 @@
 ---
 title: "Bayesian optimization of Skipper CCD parameters"
 order: 2
-period: "June 2026 – present"
+period: "June 2026 – Sept. 2026"
 where: "Walter Gray Fellow, Fermilab"
 advisors: '[Guillermo Fernandez-Moroni](https://inspirehep.net/authors/1684137), [Alex Drlica-Wagner](https://kadrlica.github.io/)'
 award: "Outstanding Poster Award, Fermilab 59th Users and Affiliates Meeting"
